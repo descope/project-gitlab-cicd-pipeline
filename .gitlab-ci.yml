@@ -21,7 +21,7 @@ stages:
 # LTS releases and has broken this pipeline before (24.04 removed apt-key).
 # Bump this on purpose, in one place.
 .descope_base:
-  image: ubuntu:24.04
+  image: ubuntu:26.04
 
 # Reusable script snippets, pulled into jobs with !reference so there is a
 # single copy of each. Hidden jobs are never executed on their own.
